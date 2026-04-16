@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tipos de Input en HTML</title>
+    <style>
+        body{
+            background-color:aliceblue
+        
+    }
+    </style>
+    
+    
+    
+</head>
+
+<body>
+    <header>
+         <h2>Demostracion de Tipos de Input en HTML</h2>
+         <p>En esta pagina mostraremos los diferentes tipos de la etiqueta INPUT junto con su descripción</p><br>
+    </header>
+   
+    <form action="">
+        <section>
+
+        <h3>Nombre</h3>
+        <label for="Nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" placeholder="Ingrese aquí su nombre">
+        <p>Nos ayuda a ingresar el texto en una sola línea</p>
+
+        </section>
+
+        <section>
+            <br>
+            <h3>Edad</h3>
+            <label for="Edad">Edad:</label>
+            <input type="number" name="edad" id="edad" min="1" max="100" placeholder="4">
+            <p>Nos ayuda a ingresar caracteres numéricos</p>
+        </section>
+
+        <section>
+            <br>
+            <h3>Genero</h3>
+            <label> <input type="radio" name="Genero">Masculino</label>
+            <label> <input type="radio" name="Genero">Femenino</label>
+            <label> <input type="radio" name="Genero">Otro</label>
+            <p>Nos permite seleccionar una sola opcion </p>
+
+        
+        </section>
+
+        <section>
+            <br>
+            <h3>Fecha</h3>
+            <label for="Fecha">Fecha:</label>
+            <input type="date" name="Fecha" id="Fecha">
+            <p> Nos proporciona un calendario para poder escoger día, mes y año</p>
+        </section>
+
+         <section>
+            <br>
+            <h3>Hora</h3>
+            <label for="Hora">Hora:</label>
+            <input type="time" name="Hora" id="Hora">
+            <p>Nos permite seleccionar una hora</p>
+        </section>
+
+
+        <section>
+            <br>
+            <h3>Email</h3>
+            <label for="Correo">Correo:</label>
+            <input type="email" id="correo" name="correo" placeholder="ejemplo@hotmail.com">
+            <p>Nos ayuda a validar que el formato sea un correo electrónico</p>
+            
+        </section>
+
+        <section>
+            <br>
+            <h3>Telefono</h3>
+            <label for="Telefono">Tel:</label>
+            <input type="tel" name="Tel" id="Tel" placeholder="099-999-9999">
+            <p>Nos ayuda a ingresar un número teléfonico</p>
+            
+        </section>
+
+
+        <section>
+            <br>
+            <h3>Archivo</h3>
+            <label for="Archivo">Archivo:</label>
+            <input type="file" name="Archivo" id="Archivo">
+            <p> Nos permite subir documentos o imagenes </p>
+        </section>
+
+        <br>
+        <br>
+
+
+         <section>
+             <input type="submit" value="Enviar">
+             <input type="reset" value="Resetear">
+             <p class="descripcion">Botones para acciones del formulario.</p>
+        </section>
+        
+    </form>
+    
+</body>
+</html>
